@@ -1,0 +1,6 @@
+streamlit
+finance-datareader
+plotly
+requests
+pandas
+streamlit-autorefresh
